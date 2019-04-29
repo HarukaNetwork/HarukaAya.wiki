@@ -45,33 +45,6 @@ Replace sqldbtype with whichever db youre using (eg postgres, mysql, sqllite, et
 repeat for your username, password, hostname (localhost?), port (5432?), and db name.
 
 
-### Configuration:
-
-There are two possible ways of configuring your bot: a config.env file, or ENV variables.
-
-The prefered version is to use a `config.env` file, as it makes it easier to see all your settings grouped together.
-This file should be placed in the topmost part of the repo.
-This is where your `API KEYS` will be loaded from, as well as your `database URI` (if you're using a database), and most of
-your other settings.
-
-An example `config.env` file could be:
-```
-    API_KEY=123456
-    BUILD_CHOICE="bleeding"
-    API_HASH='4588acb1863ead924119c885dfffba2'
-    LOGGER_GROUP=-1001200493567
-    LOGGER=True    #Incase you want to turn off logging, put this to false
-    TRT_ENABLE=False
-    PM_AUTO_BAN=True
-    CONSOLE_LOGGER_VERBOSE=True
-    SCREEN_SHOT_LAYER_ACCESS_KEY="get from screenshot layer website google it "
-    OPEN_WEATHER_MAP_APPID="get it from openweather site"
-    DB_URI="postgres://userbot:mypass@localhost:5432/userbot"
-```
-
-If you can't have a config.env file, or you missed to type something on `config.env` but then pushed it up, it is also possible to use environment variables.
-
-
 ## Starting the bot.
 
 Once you've setup your database and your configuration (see below) is complete, simply run:
